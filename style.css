@@ -1,0 +1,48 @@
+/* 🔥 GLOBAL BOX MODEL FIX */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e6;
+    padding: 20px;
+}
+
+/* HEADINGS - Beautiful Serif Font */
+h1, h2 {
+    font-family: 'Merriweather', serif;
+    margin-bottom: 20px;
+}
+
+
+.content-box {
+    width: 100%;
+    max-width: 900px;  
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #8b0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.book-description {
+    column-count: 3;        
+    column-gap: 30px;     
+    text-align: justify;
+    line-height: 1.7;
+}
